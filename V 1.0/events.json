@@ -1,0 +1,20 @@
+[
+  {
+    "enabled": false,
+    "title": "Chris Irvin / Low Frequency Output - Room Service",
+    "description": "Event details & tickets",
+    "url": "https://shotgun.live/events/chris-irvin-low-frequency-output",
+    "image": "assets/events/room-service.jpg",
+    "date": "",
+    "expires": ""
+  },
+  {
+    "enabled": false,
+    "title": "Chris Irvin / Low Frequency Output - Demo Event 2",
+    "description": "Event details & tickets",
+    "url": "https://shotgun.live/events/chris-irvin-low-frequency-output",
+    "image": "assets/events/room-service.jpg",
+    "date": "",
+    "expires": "2027-01-24T06:00:00-07:00"
+  }
+]

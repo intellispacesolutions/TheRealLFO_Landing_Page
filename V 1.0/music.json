@@ -1,0 +1,44 @@
+{
+  "sections": [
+    {
+      "title": "Original Music (Latest Release)",
+      "release": "First Contact",
+      "artwork": "assets/music/first-contact.jpg",
+      "links": [
+        {
+          "label": "Spotify",
+          "url": "https://open.spotify.com/album/1NpECPxZULVl0lzcUIOf6s"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/album/first-contact/1691420300"
+        },
+        {
+          "label": "YouTube Music",
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_mAF9oXnS7WFNKgVvDaz-iUAJTiiB-hr8E"
+        },
+        {
+          "label": "Amazon Music",
+          "url": "https://music.amazon.com/albums/B0C79G7F5B"
+        },
+        {
+          "label": "Pandora",
+          "url": "https://www.pandora.com/artist/low-frequency-output/1st-contact/ALk3Pg3fdmnxjnw"
+        },
+        {
+          "label": "TIDAL",
+          "url": "https://tidal.com/album/298630316"
+        },
+        {
+          "label": "Deezer",
+          "url": "https://www.deezer.com/us/album/450669305"
+        }
+      ]
+    },
+    {
+      "title": "DJ Mixes & Live Sets",
+      "icon": "soundcloud",
+      "directUrl": "https://soundcloud.com/lowfrequencyoutput/sets/dj-sets"
+    }
+  ]
+}

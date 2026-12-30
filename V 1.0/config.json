@@ -1,0 +1,119 @@
+{
+  "name": "Chris Ianitello",
+  "handle": "@TheRealLFO",
+  "identities": [
+    {
+      "name": "Low Frequency Output",
+      "description": "Dream Hop Pioneer"
+    },
+    {
+      "name": "Low Frequency Productions",
+      "description": "Entertainment Technology"
+    },
+    {
+      "name": "IntelliSpace Solutions",
+      "description": "Intelligent Spaces & Systems"
+    }
+  ],
+  "supportText": "Support me or any of my projects.",
+  "supportSubtext": "Help keep the lights on. Literally!",
+  "shortcuts": [
+    {
+      "label": "PayPal",
+      "url": "https://paypal.me/cianitello"
+    },
+    {
+      "label": "Venmo",
+      "url": "https://account.venmo.com/u/Chris-Ianitello"
+    },
+    {
+      "label": "Cash App",
+      "url": "https://cash.app/$ChrisIanitello"
+    }
+  ],
+  "photo": "assets/profile.jpg",
+  "projects": [
+    {
+      "name": "Low Frequency Output",
+      "initials": "LFO",
+      "logo": "assets/logos/lfo-logo.png",
+      "description": "DJ · Producer · Live Performances",
+      "email": "chris@lowfrequencyoutput.net",
+      "emailLabel": "Book Me",
+      "emailSubject": "Booking Inquiry",
+      "links": [
+        {
+          "label": "Bandcamp",
+          "url": "https://lowfrequencyoutput.bandcamp.com/"
+        },
+        {
+          "label": "LFO Instagram",
+          "url": "https://www.instagram.com/lowfrequencyoutput/"
+        },
+        {
+          "label": "LFO Facebook",
+          "url": "https://www.facebook.com/LowFrequencyOutput/"
+        }
+      ]
+    },
+    {
+      "name": "Low Frequency Productions",
+      "initials": "LFP",
+      "logo": "assets/logos/lfp-logo.png",
+      "description": "High Impact Lighting · Visuals · Entertainment Technologies",
+      "email": "chris@lowfrequencyproductions.net",
+      "emailLabel": "Get in Touch",
+      "emailSubject": "Event Production Inquiry",
+      "links": [
+        {
+          "label": "LFP Instagram",
+          "url": "https://www.instagram.com/lowfrequencyproductions/"
+        },
+        {
+          "label": "LFP Facebook",
+          "url": "https://www.facebook.com/lowfrequencypro"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@lowfrequencyproductions7452"
+        }
+      ],
+      "featuredActions": [
+        {
+          "title": "Production Photo Gallery",
+          "icon": "gallery",
+          "directUrl": "http://demo.lowfrequencyproductions.net/"
+        }
+      ]
+    },
+    {
+      "name": "IntelliSpace Solutions",
+      "initials": "ISS",
+      "logo": "assets/logos/iss-logo.png",
+      "description": "Smart Homes · Automation · IT solutions",
+      "email": "chris@intellispacesolutions.net",
+      "emailLabel": "Get a Quote",
+      "emailSubject": "Quote Request",
+      "links": [
+        {
+          "label": "Facebook",
+          "url": "https://www.facebook.com/IntelliSpaceSolutionsCO/"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/chris.ianitello"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/lowfrequencyoutput/"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/chris-ianitello/"
+    }
+  ]
+}
