@@ -1,4 +1,4 @@
-// The Real LFO — V1.0
+// The Real LFO — V1.1
 const $ = id => document.getElementById(id);
 
 // DOM and link helpers
@@ -101,7 +101,7 @@ function renderProfile(config) {
   $('photo').src = config.photo;
   $('photo').alt = config.name + ' profile';
   document.title = 'The Real LFO';
-  $('copyright').textContent = `© ${new Date().getFullYear()} ${config.name} · V1.0`;
+  $('copyright').textContent = `© ${new Date().getFullYear()} ${config.name} · V1.1`;
 }
 
 // Upcoming events
@@ -120,6 +120,12 @@ async function loadEvents() {
     container.append(
       el('h2', 'events-heading', 'Upcoming Events & Collaborations')
     );
+
+    // STATUSCARD BEGIN
+    if (typeof renderStatusCard === 'function') {
+      if (await renderStatusCard(container)) return;
+    }
+    // STATUSCARD END
 
     if (!activeEvents.length) {
       const empty = el('div', 'events-empty');
