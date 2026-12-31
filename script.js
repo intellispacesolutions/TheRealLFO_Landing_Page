@@ -1,4 +1,4 @@
-// The Real LFO — V1.0
+// The Real LFO — V1.1
 const $ = id => document.getElementById(id);
 
 // DOM and link helpers
