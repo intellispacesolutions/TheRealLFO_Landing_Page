@@ -121,6 +121,12 @@ async function loadEvents() {
       el('h2', 'events-heading', 'Upcoming Events & Collaborations')
     );
 
+    // STATUSCARD BEGIN
+    if (typeof renderStatusCard === 'function') {
+      if (await renderStatusCard(container)) return;
+    }
+    // STATUSCARD END
+
     if (!activeEvents.length) {
       const empty = el('div', 'events-empty');
 
