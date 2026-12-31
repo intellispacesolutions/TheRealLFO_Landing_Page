@@ -101,7 +101,7 @@ function renderProfile(config) {
   $('photo').src = config.photo;
   $('photo').alt = config.name + ' profile';
   document.title = 'The Real LFO';
-  $('copyright').textContent = `© ${new Date().getFullYear()} ${config.name} · V1.0`;
+  $('copyright').textContent = `© ${new Date().getFullYear()} ${config.name} · V1.1`;
 }
 
 // Upcoming events
